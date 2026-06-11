@@ -1,0 +1,50 @@
+# ========== Android Studio / IntelliJ ==========
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+.idea/modules.xml
+.idea/navEditor.xml
+.cxx/
+.externalNativeBuild/
+captures/
+
+# ========== Gradle & Build Outputs ==========
+.gradle/
+build/
+*/build/
+local.properties
+.navigation/
+
+# ========== Kotlin / Java Compilation ==========
+*.class
+*.kotlin_module
+
+# ========== OS Specific ==========
+.DS_Store
+Thumbs.db
+*.db
+
+# ========== Signing Keystores & Secrets ==========
+*.jks
+*.keystore
+*.pepk
+*.p12
+*.der
+*.pem
+private_key.pepk
+
+
+
+# ========== Log and Temporary Files ==========
+*.log
+*.tmp
+*.temp
+.gradle-user-home/
