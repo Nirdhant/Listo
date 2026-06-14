@@ -9,6 +9,15 @@
 
 **Listo** is a simple Android app for managing notes. It uses Google Gemini AI to help you write notes, set alarms, and search your notes using everyday questions.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/86772915-c315-4d4f-b072-b78bf0362746" width="30%" alt="Listo App Screenshot 1" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/5437898d-f3ef-419e-93db-9c0b98da7713" width="30%" alt="Listo App Screenshot 2" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/196e923a-7525-4454-890b-902e8942c8f9" width="30%" alt="Listo App Screenshot 3" />
+</p>
+
+
 ---
 
 ## ✨ Key Features
